@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/eea195a6e57b8a2558d287c54f43dc0e1bbd8092...3f99037d1a0bccb30adcf0e134bacd91b73c8f0d)  
+#### [:mega: Full Changelog. ](https://github.com/openwrt/packages/compare/3f99037d1a0bccb30adcf0e134bacd91b73c8f0d...a0cb4f45d9500ed4238602aa0c1fa60895a3314a)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-3f99037d1|John Audia|Mon Dec 21 12:16:16 2026 +0000|snort3: fix manual mode startup in init script
-a7efdd458|John Audia|Tue Dec 8 06:14:56 2026 -0500|snort3: update to 3.13.3.0
-ffc41f75e|Josef Schlehofer|Mon Dec 21 11:15:41 2026 +0100|dbus: create /etc/dbus-1/system.d
-f2ace2d12|Alex Rybonka|Thu Dec 17 19:15:52 2026 +0100|cloudflared: update to 2026.12.2
-259093947|Tyrel M. McQueen|Fri Dec 11 23:10:02 2026 -0500|unbound: update to 1.26.3
-fa813daec|George Sapkin|Mon Dec 7 21:11:09 2026 +0200|adguardhome: bump to 1.0.2
-68f46d5b7|Hauke Mehrtens|Thu Dec 17 22:13:50 2026 +0100|usteer: update to Git HEAD (2026-12-16)
-eda9e3345|Jan Froch|Sun Jun 21 21:12:18 2026 +0200|usteer: update to Git HEAD (2026-05-19)
-5fb0cce29|Stan Grishin|Fri Dec 11 00:07:38 2026 +0000|pbr: update to 1.2.4-4
-754ff75de|Stan Grishin|Mon Nov 9 23:55:32 2026 +0000|pbr: update to 1.2.4-2
-acc6ba0d0|Michael Heimpold|Thu Dec 17 18:39:20 2026 +0100|php8: update to 8.4.29
-9d4dd541f|Ray Wang|Fri Dec 18 00:18:51 2026 +0800|hev-socks5-server: update to 2.15.0
-e3f8990d8|Josef Schlehofer|Thu Dec 10 22:59:58 2026 +0200|ddns-scripts: check lookup_host and dns_server in the LuCI helper
-f65e2d10a|Florian Eckert|Fri Dec 11 08:55:10 2026 +0000|ddns-scripts: validate registered IP before assignment
-1cd9b4ae7|Hannu Nyman|Fri Dec 18 08:21:53 2026 +0200|nano: update to 9.4
+a0cb4f45d|Aaron Curley|Fri Nov 6 17:22:26 2026 -0600|udp-broadcast-relay-redux: update to multi-target version
+7209d9135|Aaron Curley|Sun Aug 9 17:04:38 2026 -0400|udp-broadcast-relay-redux: init file improvements
+458cbd440|Aaron Curley|Mon Jul 27 18:25:34 2026 -0500|udp-broadcast-relay-redux: whitespace in .init & .config file
+9bc37b9ab|Aaron Curley|Sun Jul 26 19:33:16 2026 -0500|udp-broadcast-relay-redux: modernize Makefile. Add test-version.sh
+c9474a562|Aaron Curley|Sun Jul 26 18:55:42 2026 -0500|udp-broadcast-relay-redux: switch package to new fork location
+0a395cc67|Aaron Curley|Sun Jul 26 19:05:20 2026 -0500|udp-broadcast-relay-redux: rename package directory to remove -openwrt suffix
+809d8dc0c|Aaron Curley|Sun Jul 26 18:48:31 2026 -0500|udp-broadcast-relay-redux: revert "udp-broadcast-relay-redux: remove package"
+a055019cd|Josef Schlehofer|Sun Sep 27 21:46:12 2026 +0200|strongswan: add patches for 11 security issues
+0af679c76|Dmitry Polyakov|Fri Dec 4 20:08:51 2026 +0300|python-ble2mqtt: add missing python3-codecs dependency
+da48713a9|Alexandru Ardelean|Mon Apr 13 08:17:57 2026 +0000|python-ble2mqtt: update to 0.2.5; add test.sh
+b89856534|Chaowei Han|Sun Oct 25 17:38:53 2026 +0800|tailscale: add ts_omit_flashappliance build tag
+5f2680492|Robert Foss|Tue Nov 10 22:55:50 2026 +0100|bird-babel-collector: add new package
+920d56771|Daniel Golle|Wed Dec 9 22:14:52 2026 +0000|exim: update to 4.100.3
+36e6781c3|George Sapkin|Tue Dec 22 10:59:37 2026 +0200|yt-dlp: bump to 2026.12.12
+5f9a4957b|George Sapkin|Tue Dec 8 21:04:11 2026 +0200|yt-dlp: bump to 2026.12.06
 
 
 </details>
